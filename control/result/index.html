@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Афиша</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="event.config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header><h1 id="title"></h1><span id="city"></span></header>
+    <section id="poster" aria-labelledby="title">
+      <div class="schedule">
+        <div class="date-group"><time id="date"></time><small id="year" hidden></small></div>
+        <div class="time-group"><time id="time"></time><span id="zone"></span></div>
+      </div>
+      <div class="track" id="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+      <div class="info">
+        <div class="countdown"><span id="state" aria-live="polite"></span>
+          <span id="digits" aria-hidden="true"></span><span class="sr" id="spoken" role="timer" aria-live="off"></span>
+        </div>
+        <button type="button" id="calendar" data-text="calendar"></button>
+      </div>
+      <div class="demo" id="demo" hidden><span data-text="demo"></span><button type="button" id="play"></button></div>
+    </section>
+    <form novalidate>
+      <label for="email" data-text="email"></label>
+      <div class="entry"><input required type="email" id="email" autocomplete="off" aria-describedby="hint">
+        <button id="submit" data-text="submit" disabled hidden></button></div>
+      <p id="hint" role="status"></p>
+      <div id="consents" hidden>
+        <label class="check"><input type="checkbox" required id="agree"><span data-text="consent"></span></label>
+        <details class="policy"><summary data-text="policy"></summary><p data-text="policyBody"></p></details>
+        <label class="check" id="marketing"><input type="checkbox"><span data-text="marketing"></span></label>
+      </div>
+    </form>
+    <details class="details"><summary data-text="details"></summary>
+      <p id="route"></p>
+      <dl>
+        <div><dt data-text="opens"></dt><dd id="opens"></dd></div>
+        <div><dt data-text="start"></dt><dd id="starts"></dd></div>
+        <div><dt data-text="place"></dt><dd id="place"></dd></div>
+        <div><dt data-text="status"></dt><dd id="status"></dd></div>
+      </dl>
+    </details>
+  </main>
+</body>
+</html>
+
