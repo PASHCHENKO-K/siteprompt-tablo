@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись | Афиша за&nbsp;час</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./event.config.js" defer></script>
+  <script src="./site.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body class="site" data-page="register">
+  <header class="site-header" data-site-header></header>
+  <main id="content">
+    <section class="page-heading">
+      <h1>Запись на&nbsp;мастерскую</h1>
+      <p class="page-meta"><span data-event="date-range"></span><span>Начало в&nbsp;<span data-event="start-time"></span> <span data-event="zone"></span></span></p>
+    </section>
+
+    <section class="register-conditions" aria-label="Условия участия">
+      <dl class="conditions" data-conditions></dl>
+    </section>
+
+    <form id="registration" autocomplete="off" aria-label="Демонстрационная запись">
+      <label class="email-label" for="email" data-text="email">Почта для&nbsp;записи</label>
+      <div class="form-row">
+        <input id="email" type="email" inputmode="email" required spellcheck="false" aria-describedby="note">
+      </div>
+      <p id="note" data-text="privacyNote" role="status">Демо. Данные не&nbsp;отправляются</p>
+      <div id="agreements" hidden>
+        <label class="check"><input id="required" type="checkbox" required><span data-text="consent"></span></label>
+        <details class="policy">
+          <summary data-text="policy"></summary>
+          <p data-text="policyBody"></p>
+          <p><a href="./privacy.html">Подробнее о&nbsp;демоформе</a></p>
+        </details>
+        <label class="check" id="marketing-row"><input id="marketing" type="checkbox"><span data-text="marketing"></span><span class="optional">(необязательно)</span></label>
+      </div>
+      <button id="submit" class="action" type="submit" data-text="submit" hidden disabled></button>
+    </form>
+
+    <div class="register-links">
+      <button class="text-link" id="calendar" type="button" data-text="calendar">Добавить в&nbsp;календарь</button>
+      <a class="text-link" href="./faq.html">Вопросы об&nbsp;участии</a>
+    </div>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+</body>
+</html>

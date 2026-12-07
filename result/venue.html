@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Место | Афиша за&nbsp;час</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./event.config.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body class="site" data-page="venue">
+  <header class="site-header" data-site-header></header>
+  <main id="content">
+    <section class="page-heading">
+      <h1>Место встречи</h1>
+      <p class="venue-intro"><span>Соберёмся в&nbsp;мастерской.</span><span>Адрес пока уточняется.</span></p>
+    </section>
+
+    <figure class="gallery" aria-label="Иллюстрации площадки" data-gallery>
+      <div class="gallery-frame">
+        <div class="gallery-track" data-gallery-track tabindex="0" aria-label="Кадры мастерской">
+          <img src="./assets/workshop-room.webp" width="1536" height="1024" alt="Светлая мастерская с длинными столами у окон" draggable="false">
+          <img src="./assets/workshop-table.webp" width="1536" height="1024" alt="Рабочий стол с бумагой, карандашом и эскизами афиш" draggable="false">
+        </div>
+        <button class="gallery-arrow gallery-prev" type="button" data-gallery-prev aria-label="Предыдущий кадр">←</button>
+        <button class="gallery-arrow gallery-next" type="button" data-gallery-next aria-label="Следующий кадр">→</button>
+        <button class="gallery-pause" type="button" data-gallery-pause aria-label="Приостановить автолистание" hidden><span aria-hidden="true">Ⅱ</span></button>
+      </div>
+      <figcaption>Иллюстрации площадки</figcaption>
+    </figure>
+
+    <section class="editorial-section grid" aria-labelledby="arrival-title">
+      <div class="editorial-lead"><h2 id="arrival-title">Как подготовиться</h2></div>
+      <div class="editorial-body">
+        <p>Вспомните один повод, который хочется отметить. Подойдёт встреча, поездка или&nbsp;маленькая победа. Запишите в&nbsp;двух словах, кого хотите позвать.</p>
+        <p>Для&nbsp;черновика хватит бумаги и&nbsp;карандаша. Возьмите немного любопытства и&nbsp;оставьте себе право передумать после первого наброска.</p>
+        <div class="actions">
+          <a class="action" href="./register.html">Записаться</a>
+          <a class="text-link" href="./faq.html">Условия и&nbsp;вопросы</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+</body>
+</html>

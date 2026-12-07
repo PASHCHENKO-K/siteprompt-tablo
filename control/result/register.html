@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Условия участия, демозапись и файл календаря.">
+  <title>Запись — Афиша за час</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="event.config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Основная навигация">
+      <a class="brand" href="index.html" data-event="series">Встреча</a>
+      <a class="nav-link" href="program.html">Программа</a>
+      <a class="nav-link" href="venue.html">Место</a>
+      <a class="nav-link" href="faq.html">Вопросы</a>
+      <a class="nav-link" href="register.html" aria-current="page">Запись</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="page-intro">
+      <h1>Запись</h1>
+      <p data-event="conditions"></p>
+    </header>
+    <section class="grid registration" aria-label="Демозапись">
+      <form class="register-form" data-register novalidate autocomplete="off">
+        <p class="form-intro" id="form-intro">Это демозапись. Форма проверяет адрес в&nbsp;браузере. Заявка не&nbsp;отправляется, адрес не&nbsp;сохраняется.</p>
+
+        <label class="email-label" for="email">Электронная почта</label>
+        <input id="email" type="email" inputmode="email" autocomplete="off" placeholder="name@example.ru" aria-describedby="form-intro form-status" required>
+        <p class="form-status" id="form-status" role="status" aria-atomic="true"></p>
+
+        <div class="consents">
+          <label><input data-required-consent type="checkbox" required><span>Согласен на&nbsp;проверку формата адреса в&nbsp;браузере (обязательно).</span></label>
+          <p class="policy">Как работает проверка, описано <a href="privacy.html">на&nbsp;странице о&nbsp;демоданных</a>.</p>
+          <label><input type="checkbox"><span>Согласен на&nbsp;получение напоминания (по&nbsp;желанию, в&nbsp;демо оно не&nbsp;придёт).</span></label>
+        </div>
+        <button class="button form-submit" type="submit" hidden disabled>Записаться<span aria-hidden="true">→</span></button>
+      </form>
+
+      <aside class="calendar">
+        <h2>Добавить в&nbsp;календарь</h2>
+        <p><span data-event="dateRange"></span><br>Начало в&nbsp;<time data-event="startTime" data-date="start"></time>, <span data-event="zone"></span></p>
+        <a class="text-link" data-calendar download="afisha-za-chas.ics" hidden>Скачать файл ICS<span aria-hidden="true">↓</span></a>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <p>Адрес в&nbsp;демоформе проверяется в&nbsp;браузере и&nbsp;не&nbsp;сохраняется.</p>
+      <a href="privacy.html">О&nbsp;демоданных</a>
+    </div>
+  </footer>
+</body>
+</html>

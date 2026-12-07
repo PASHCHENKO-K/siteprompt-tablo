@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Первый час мастерской и три дня самостоятельной работы.">
+  <title>Программа — Афиша за час</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="event.config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="program">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Основная навигация">
+      <a class="brand" href="index.html" data-event="series">Встреча</a>
+      <a class="nav-link" href="program.html" aria-current="page">Программа</a>
+      <a class="nav-link" href="venue.html">Место</a>
+      <a class="nav-link" href="faq.html">Вопросы</a>
+      <a class="nav-link" href="register.html">Запись</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="page-intro">
+      <h1>Программа</h1>
+      <p>Начнём <span data-event="startDateLong"></span> в&nbsp;<time data-event="startTime" data-date="start"></time>, <span data-event="zone"></span>. После первого часа останется три дня, чтобы проверить и&nbsp;сохранить афишу.</p>
+    </header>
+
+    <section class="accordion schedule" aria-label="Расписание мастерской" data-schedule></section>
+
+    <section class="grid section overview after-content">
+      <div>
+        <h2>Что делает ведущий</h2>
+        <p>Ведущий покажет два примера, поможет сформулировать задачу и&nbsp;задаст вопросы по&nbsp;вашему черновику. Решения по&nbsp;афише остаются за&nbsp;вами.</p>
+      </div>
+      <div>
+        <h2>Как проверить афишу</h2>
+        <p>Покажите черновик человеку из&nbsp;своей аудитории. Спросите, что за&nbsp;событие он увидел, когда оно пройдёт и&nbsp;как в&nbsp;нём участвовать. По&nbsp;ответам уточните текст или порядок элементов.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <p>Адрес в&nbsp;демоформе проверяется в&nbsp;браузере и&nbsp;не&nbsp;сохраняется.</p>
+      <a href="privacy.html">О&nbsp;демоданных</a>
+    </div>
+  </footer>
+</body>
+</html>

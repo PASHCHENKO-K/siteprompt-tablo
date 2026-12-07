@@ -3,50 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Афиша</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="event.config.js"></script>
-  <script defer src="app.js"></script>
+  <meta name="description" content="Четырёхдневная мастерская для организаторов небольших событий и авторов проектов.">
+  <title>Афиша за час</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="event.config.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <main>
-    <header><h1 id="title"></h1><span id="city"></span></header>
-    <section id="poster" aria-labelledby="title">
-      <div class="schedule">
-        <div class="date-group"><time id="date"></time><small id="year" hidden></small></div>
-        <div class="time-group"><time id="time"></time><span id="zone"></span></div>
+<body data-page="index">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Основная навигация">
+      <a class="brand" href="index.html" data-event="series" aria-current="page">Встреча</a>
+      <a class="nav-link" href="program.html">Программа</a>
+      <a class="nav-link" href="venue.html">Место</a>
+      <a class="nav-link" href="faq.html">Вопросы</a>
+      <a class="nav-link" href="register.html">Запись</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="poster" aria-labelledby="event-name">
+      <div class="poster-title">
+        <h1 id="event-name" data-event="name"></h1>
+        <p class="location" data-event="city"></p>
       </div>
-      <div class="track" id="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
-      <div class="info">
-        <div class="countdown"><span id="state" aria-live="polite"></span>
-          <span id="digits" aria-hidden="true"></span><span class="sr" id="spoken" role="timer" aria-live="off"></span>
+
+      <div class="grid poster-body">
+        <div class="poster-date">
+          <time class="date-number" data-event="dateNumber" data-date="start"></time>
+          <p class="date-meta"><span data-event="dateRange"></span><span>Начало в&nbsp;<time data-event="startTime" data-date="start"></time>, <span data-event="zone"></span></span></p>
         </div>
-        <button type="button" id="calendar" data-text="calendar"></button>
+
+        <div class="countdown" data-countdown role="timer">
+          <p class="countdown-caption" data-countdown-caption>До&nbsp;начала</p>
+          <div class="countdown-units" aria-hidden="true">
+            <div class="unit unit-days">
+              <div class="flaps" data-unit="days"></div>
+              <span class="unit-label">дни</span>
+            </div>
+            <div class="unit unit-hours">
+              <div class="flaps" data-unit="hours"></div>
+              <span class="unit-label">часы</span>
+            </div>
+            <div class="unit unit-minutes">
+              <div class="flaps" data-unit="minutes"></div>
+              <span class="unit-label">минуты</span>
+            </div>
+            <div class="unit unit-seconds">
+              <div class="flaps" data-unit="seconds"></div>
+              <span class="unit-label">секунды</span>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="demo" id="demo" hidden><span data-text="demo"></span><button type="button" id="play"></button></div>
+
+      <div class="timeline">
+        <progress data-timeline max="1" value="0" aria-label="Время от открытия записи до начала встречи"></progress>
+        <div class="timeline-labels">
+          <span>Открытие записи <time data-event="openingDate" data-date="registrationOpens"></time></span>
+          <span>Начало <time data-event="startDateShort" data-date="start"></time></span>
+        </div>
+      </div>
     </section>
-    <form novalidate>
-      <label for="email" data-text="email"></label>
-      <div class="entry"><input required type="email" id="email" autocomplete="off" aria-describedby="hint">
-        <button id="submit" data-text="submit" disabled hidden></button></div>
-      <p id="hint" role="status"></p>
-      <div id="consents" hidden>
-        <label class="check"><input type="checkbox" required id="agree"><span data-text="consent"></span></label>
-        <details class="policy"><summary data-text="policy"></summary><p data-text="policyBody"></p></details>
-        <label class="check" id="marketing"><input type="checkbox"><span data-text="marketing"></span></label>
+
+    <section class="grid section overview">
+      <div>
+        <h2>Что получится</h2>
+        <p>За&nbsp;первый час вы соберёте черновик афиши: с&nbsp;названием, ключевой информацией и&nbsp;понятным действием для&nbsp;читателя.</p>
       </div>
-    </form>
-    <details class="details"><summary data-text="details"></summary>
-      <p id="route"></p>
-      <dl>
-        <div><dt data-text="opens"></dt><dd id="opens"></dd></div>
-        <div><dt data-text="start"></dt><dd id="starts"></dd></div>
-        <div><dt data-text="place"></dt><dd id="place"></dd></div>
-        <div><dt data-text="status"></dt><dd id="status"></dd></div>
-      </dl>
-    </details>
+      <div>
+        <h2>Кому подойдёт</h2>
+        <p>Организаторам небольших событий и&nbsp;авторам проектов. Можно прийти с&nbsp;идеей или выбрать повод прямо на&nbsp;встрече.</p>
+      </div>
+    </section>
+
+    <section class="grid section split">
+      <div class="split-lead">
+        <h2>Первый час</h2>
+        <p>Разберём примеры, сделаем свой черновик и&nbsp;обсудим, что читатель заметит первым.</p>
+        <a class="text-link" href="program.html">Вся программа<span aria-hidden="true">→</span></a>
+      </div>
+      <ol class="split-content preview" data-schedule-preview aria-label="Этапы первого часа"></ol>
+    </section>
+
+    <section class="grid section split split-venue">
+      <div class="split-lead">
+        <h2>Где встречаемся</h2>
+        <p><span data-event="venue"></span>.<br><span data-event="address"></span></p>
+        <a class="text-link" href="venue.html">Посмотреть место<span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="split-content">
+        <img class="preview-image" src="assets/workshop-room.webp" alt="Светлый зал мастерской с рабочими столами">
+        <figcaption>Иллюстрации площадки</figcaption>
+      </figure>
+    </section>
+
+    <section class="grid section split">
+      <div class="split-lead">
+        <h2>Участие</h2>
+        <p data-event="conditions"></p>
+      </div>
+      <div class="split-content">
+        <p>Первый час проведём вместе. Следующие три дня вы сможете проверить и&nbsp;доработать афишу в&nbsp;своём темпе.</p>
+        <a class="button" href="register.html">Перейти к&nbsp;записи<span aria-hidden="true">→</span></a>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <p>Адрес в&nbsp;демоформе проверяется в&nbsp;браузере и&nbsp;не&nbsp;сохраняется.</p>
+      <a href="privacy.html">О&nbsp;демоданных</a>
+    </div>
+  </footer>
 </body>
 </html>
-

@@ -81,8 +81,7 @@ h1 {
 .text-button { border: 0; padding: 4px 0; background: transparent; }
 .calendar { grid-column: span 4; display: inline-flex; align-items: center; gap: 9px; justify-self: end; }
 .text-button:hover { text-decoration: underline; text-underline-offset: 3px; }
-#demo { margin-top: 14px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; color: var(--muted); }
-#demo, #demo-control, .policy { font-size: 13px; }
+.policy { font-size: 13px; }
 .underline, .policy summary { text-decoration: underline; text-underline-offset: 3px; }
 #registration { margin-top: 44px; max-width: 540px; }
 .email-label { display: block; font-size: 17px; font-weight: 520; }
