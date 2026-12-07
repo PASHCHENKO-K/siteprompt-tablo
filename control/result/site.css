@@ -81,7 +81,7 @@ button:not(:disabled) { cursor: pointer; }
   content: "";
 }
 
-@view-transition { navigation: auto; }
+
 ::view-transition-old(root) { animation: 160ms ease-out both page-out; }
 ::view-transition-new(root) { animation: 160ms ease-out both page-in; }
 ::view-transition-group(site-header),
@@ -392,6 +392,7 @@ details[open] .disclosure-icon::after { transform: translate(-50%, -50%) scaleY(
 .form-submit { margin-top: 24px; }
 .calendar { grid-column: 9 / -1; align-self: start; padding-top: 18px; border-top: 1px solid var(--line); }
 .calendar h2 { font-size: clamp(1.4rem, 2.15vw, 1.85rem); }
+[data-page=register] h1 { font-size: clamp(2.35rem, 5vw, 3.75rem); }
 .privacy-copy { max-width: 70ch; padding-bottom: var(--section); }
 
 .site-footer { border-top: 1px solid var(--line); }

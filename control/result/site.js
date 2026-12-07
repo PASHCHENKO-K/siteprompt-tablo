@@ -1,6 +1,8 @@
 (() => {
   'use strict';
 
+
+
   const event = window.EVENT;
   const start = new Date(event.start);
   const opens = new Date(event.registrationOpens);
